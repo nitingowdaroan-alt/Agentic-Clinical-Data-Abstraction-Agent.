@@ -1,0 +1,100 @@
+DISCHARGE SUMMARY
+
+Patient Name: Maria Garcia
+MRN: 987654321
+DOB: 03/15/1958
+Age: 65 years
+Sex: Female
+
+Admission Date: 02/01/2024
+Discharge Date: 02/05/2024
+Length of Stay: 4 days
+
+Attending Physician: Dr. Michael Chen, MD
+Primary Care Physician: Dr. Lisa Thompson, MD
+
+PRINCIPAL DIAGNOSIS:
+Acute exacerbation of Congestive Heart Failure (I50.9)
+
+SECONDARY DIAGNOSES:
+1. Atrial Fibrillation (I48.91)
+2. Type 2 Diabetes Mellitus with nephropathy (E11.21)
+3. Chronic Kidney Disease Stage 3 (N18.3)
+4. Hypertension (I10)
+5. Hypothyroidism (E03.9)
+
+REASON FOR ADMISSION:
+Mrs. Garcia presented to the Emergency Department with progressive dyspnea and bilateral lower extremity edema over the past week. She reported orthopnea requiring 3 pillows to sleep and paroxysmal nocturnal dyspnea. She denied chest pain.
+
+HOSPITAL COURSE:
+The patient was admitted to the Cardiac Care Unit for acute decompensated heart failure. She was found to be in atrial fibrillation with rapid ventricular response (HR 120s). BNP was elevated at 1,250 pg/mL. Chest X-ray showed cardiomegaly with pulmonary vascular congestion and bilateral pleural effusions.
+
+She was started on IV Furosemide 40mg BID with good diuretic response. Her rate was controlled with Metoprolol. Echocardiogram showed EF of 35% (reduced from 45% on prior echo). She was continued on anticoagulation with Apixaban for stroke prevention.
+
+By day 3, she had significant improvement in symptoms with resolution of dyspnea at rest and reduced edema. She was transitioned to oral Furosemide and tolerated well. Cardiology was consulted and recommended optimization of GDMT including initiation of Entresto.
+
+ALLERGIES:
+NKDA (No Known Drug Allergies)
+
+PROCEDURES PERFORMED:
+1. Transthoracic Echocardiogram - 02/02/2024
+2. Diagnostic Thoracentesis (right) - 02/03/2024 (200cc straw-colored fluid removed)
+
+DISCHARGE VITAL SIGNS:
+BP: 118/72 mmHg
+HR: 76 bpm (controlled AF)
+Temp: 98.2 F (36.8 C)
+RR: 18/min
+SpO2: 96% on RA
+Weight: 165 lbs (dry weight, down 12 lbs from admission)
+
+DISCHARGE LABORATORY VALUES:
+BNP: 450 pg/mL (improved from 1,250)
+Creatinine: 1.8 mg/dL (baseline 1.6)
+BUN: 32 mg/dL
+Potassium: 4.0 mEq/L
+Sodium: 138 mEq/L
+Hemoglobin: 11.2 g/dL
+HbA1c: 7.8%
+TSH: 2.1 mIU/L
+
+DISCHARGE MEDICATIONS:
+1. Entresto 24-26 mg PO BID (new)
+2. Metoprolol Succinate 50 mg PO daily (increased from 25mg)
+3. Furosemide 40 mg PO BID (increased from 20mg daily)
+4. Spironolactone 25 mg PO daily (new)
+5. Apixaban 5 mg PO BID (continued)
+6. Metformin 500 mg PO BID (continued, held during admission)
+7. Levothyroxine 75 mcg PO daily (continued)
+8. Potassium Chloride 20 mEq PO daily (new)
+
+DISCHARGE CONDITION:
+Stable, improved
+
+DISCHARGE DISPOSITION:
+Home with home health services
+
+FOLLOW-UP APPOINTMENTS:
+1. Cardiology (Dr. Chen) - 02/12/2024
+2. Primary Care (Dr. Thompson) - 02/19/2024
+3. Nephrology - to be scheduled
+
+DISCHARGE INSTRUCTIONS:
+1. Low sodium diet (< 2g/day)
+2. Fluid restriction (< 2L/day)
+3. Daily weights - call if gain > 3 lbs in 1 day or > 5 lbs in 1 week
+4. Activity as tolerated, no heavy lifting > 10 lbs for 2 weeks
+5. Heart failure education provided by nursing staff
+6. Smoking cessation counseling (patient denies current smoking)
+
+WARNING SIGNS TO SEEK IMMEDIATE MEDICAL ATTENTION:
+- Chest pain
+- Severe shortness of breath
+- Rapid weight gain
+- Dizziness or syncope
+
+PROGNOSIS:
+Guarded. Patient has systolic heart failure with reduced ejection fraction and multiple comorbidities requiring close follow-up and medication optimization.
+
+Dictated by: Dr. Michael Chen, MD
+Date: 02/05/2024
